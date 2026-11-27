@@ -1,8 +1,7 @@
-- 👋 Hi, I’m @luckzynder
-- 👀 I’m interested in software dev
-- 🌱 I’m currently learning programming
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 👋 Hi, I’m @Abel Bayelign
+- 👀 I’m interested in software development aspiring building real world projects 
+- 💞️ I’m looking to collaborate on
+- 📫 How to reach me you can email me abelbayelign@gmail.com 
 - 😄 Pronouns: he
 -  
 
